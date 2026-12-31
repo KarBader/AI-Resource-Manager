@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.gguf
+*.safetensors
+*.partial/
+*.log
+.env
+.env.*
+.arm-desktop/
+.arm-verification/
+downloads/
+dist/
+build/
+
+# Local review, packaging and workstation artifacts
+*.sqlite*
+*.zip
+*.tar.gz
+*.part
+*.pem
+*.key
+AI_Resource_Manager_Phase*.py
+*Handoff*.md
+visual-review/

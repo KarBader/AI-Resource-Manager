@@ -1,0 +1,4 @@
+AI Resource Manager 0.2.0-beta.1
+Linux source distribution
+SPDX-License-Identifier: GPL-3.0-only
+Verify packaged files with sha256sum --check SHA256SUMS.
